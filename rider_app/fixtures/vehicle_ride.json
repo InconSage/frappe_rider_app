@@ -1,0 +1,32 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "Vehicle Ride",
+  "image": "/files/carbon (8).png",
+  "make": "SEDAN",
+  "modified": "2026-01-08 17:29:52.086225",
+  "name": "TATA",
+  "price_per_km": 15.0,
+  "type": "SEDAN"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Vehicle Ride",
+  "image": "/files/carbon (8).png",
+  "make": "MAHINDRA",
+  "modified": "2026-01-08 17:30:20.192757",
+  "name": "MAHINDRA",
+  "price_per_km": 30.0,
+  "type": "SUV"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Vehicle Ride",
+  "image": "/files/carbon (8).png",
+  "make": "TATA2",
+  "modified": "2026-01-08 17:30:42.220792",
+  "name": "TATA1",
+  "price_per_km": 30.0,
+  "type": "SUV"
+ }
+]

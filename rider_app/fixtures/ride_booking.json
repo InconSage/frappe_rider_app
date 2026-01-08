@@ -1,0 +1,99 @@
+[
+ {
+  "add_ons": [
+   {
+    "amount": 1500.0,
+    "data_eebk": null,
+    "parent": "MAHINDRA-2026-0001",
+    "parentfield": "add_ons",
+    "parenttype": "Ride Booking",
+    "service": "Tourist Guides"
+   },
+   {
+    "amount": 1000.0,
+    "data_eebk": null,
+    "parent": "MAHINDRA-2026-0001",
+    "parentfield": "add_ons",
+    "parenttype": "Ride Booking",
+    "service": "Travel Insurance"
+   }
+  ],
+  "booking_date": "2026-01-09",
+  "customer": "ARUN SARANGI",
+  "customer_name": "ARUN SARANGI",
+  "customer_no": null,
+  "docstatus": 0,
+  "doctype": "Ride Booking",
+  "estimated_km": 12.0,
+  "make": "MAHINDRA",
+  "modified": "2026-01-08 17:53:31.784599",
+  "name": "MAHINDRA-2026-0001",
+  "price_per_km": 30.0,
+  "return_date": "2026-01-22",
+  "total_amount": 2860.0,
+  "type": "SUV",
+  "vehicle_ride": "MAHINDRA"
+ },
+ {
+  "add_ons": [
+   {
+    "amount": 1500.0,
+    "data_eebk": null,
+    "parent": "MAHINDRA-2026-0002",
+    "parentfield": "add_ons",
+    "parenttype": "Ride Booking",
+    "service": "Tourist Guides"
+   },
+   {
+    "amount": 1000.0,
+    "data_eebk": null,
+    "parent": "MAHINDRA-2026-0002",
+    "parentfield": "add_ons",
+    "parenttype": "Ride Booking",
+    "service": "Travel Insurance"
+   }
+  ],
+  "booking_date": "2026-01-09",
+  "customer": "VARUN DEY",
+  "customer_name": "VARUN DEY",
+  "customer_no": null,
+  "docstatus": 0,
+  "doctype": "Ride Booking",
+  "estimated_km": 12.0,
+  "make": "MAHINDRA",
+  "modified": "2026-01-08 17:54:06.207975",
+  "name": "MAHINDRA-2026-0002",
+  "price_per_km": 30.0,
+  "return_date": "2026-01-22",
+  "total_amount": 2860.0,
+  "type": "SUV",
+  "vehicle_ride": "MAHINDRA"
+ },
+ {
+  "add_ons": [
+   {
+    "amount": 1500.0,
+    "data_eebk": null,
+    "parent": "TATA1-2026-0003",
+    "parentfield": "add_ons",
+    "parenttype": "Ride Booking",
+    "service": "Tourist Guides"
+   }
+  ],
+  "booking_date": "2026-01-09",
+  "customer": "VARUN DEY",
+  "customer_name": "VARUN DEY",
+  "customer_no": null,
+  "docstatus": 0,
+  "doctype": "Ride Booking",
+  "estimated_km": 100.0,
+  "make": "TATA2",
+  "modified": "2026-01-08 17:54:24.716168",
+  "name": "TATA1-2026-0003",
+  "price_per_km": 30.0,
+  "return_date": "2026-01-22",
+  "total_amount": 4500.0,
+  "type": "SUV",
+  "vehicle_ride": "TATA1"
+ }
+]
